@@ -41,37 +41,6 @@
 Frontend: Flutter Dart
 Backend: Supabase
 База данных - models:
-users
-  id (PK, uuid)
-  email (unique)
-  password_hash
-  username text
-  created_at datetime
-  updated_at datetime
+<img width="542" height="668" alt="image" src="https://github.com/user-attachments/assets/deda098b-07d1-4cee-a76b-49449f6f4f8d" />
 
-places
-  id (PK, uuid)
-  user_id (FK → users.id)
-  title text
-  description text
-  address text
-  latitude (decimal)
-  longitude (decimal)
-  category (enum: restaurant, cafe, museum, park...)
-  rating (integer, 1-5)
-  visit_date (date)
-  created_at
-  updated_at
 
-photos
-  id (PK, uuid)
-  place_id (FK → places.id)
-  image_url text
-  caption text
-  created_at datetime
-
-favorites
-  id (PK, uuid)
-  user_id (FK → users.id)
-  place_id (FK → places.id)
-  created_at datetime

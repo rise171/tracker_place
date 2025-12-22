@@ -49,13 +49,17 @@ ER-диаграмма:
 ![img.png](img.png)
 
 Структура проекта:
+
 ![img_4.png](img_4.png)
 
 Политики в Supabase:
+
 ![img_21.png](img_21.png)
+
 ![img_22.png](img_22.png)
 
 Работа с зависимостями:
+
 ![img_1.png](img_1.png)
 
 image_picker (^1.0.0) - Выбор изображений из галереи или камеры
@@ -76,48 +80,75 @@ flutter_test - Фреймворк для тестирования Flutter-при
 flutter_launcher_icons (^0.14.4) - Генерация иконок приложения
 
 Добавление разрешения в манифест:
+
 ![img_3.png](img_3.png)
 
 Скрины работы приложения:
 1. Вход/регситрация:
 
 ![img_5.png](img_5.png)
+
 ![img_6.png](img_6.png)
+
 2. Главная страница:
 
 ![img_7.png](img_7.png)
+
 3. Страница избранного:
 
 ![img_8.png](img_8.png)
+
 4. Страница профиля:
 
 ![img_9.png](img_9.png)
+
 ![img_10.png](img_10.png)
+
 5. Создание места:
 
 ![img_11.png](img_11.png)
+
 ![img_12.png](img_12.png)
+
 ![img_16.png](img_16.png)
+
 6. Редактирование места:
 
 ![img_19.png](img_19.png)
+
 ![img_20.png](img_20.png)
+
 7. Удаление места:
 ![img_15.png](img_15.png)
+
 ![img_13.png](img_13.png)
+
 ![img_14.png](img_14.png)
-8. Поиск:
+
+9. Поиск:
+    
 ![img_18.png](img_18.png)
-9. Сортировка:
+
+11. Сортировка:
+    
 ![img_17.png](img_17.png)
-10. Работа с камерой и удаление фото:
+
+13. Работа с камерой и удаление фото:
+    
 ![img_23.png](img_23.png)
+
 ![img_24.png](img_24.png)
 
 Данные в Supabase:
+
 ![img_25.png](img_25.png)
+
 ![img_26.png](img_26.png)
+
 ![img_27.png](img_27.png)
+
 ![img_28.png](img_28.png)
+
 ![img_29.png](img_29.png)
+
 ![img_30.png](img_30.png)
